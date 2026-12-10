@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="pasture">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sreelakshmy Prithviraj — Data Analytics & Renewable Energy Portfolio</title>
+  <meta name="description" content="Cow-themed portfolio of Sreelakshmy Prithviraj — Renewable Energy & Project Management professional transitioning into Data Analytics (SQL, Python, Excel, Power BI) from Kerala, India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Holstein Cow-Spot Backdrop -->
+  <div class="pasture-backdrop" aria-hidden="true">
+    <svg class="spot-blob spot-blob--1" viewBox="0 0 200 200">
+      <path d="M48,-59C62,-49,73,-33,77,-15C81,3,78,23,67,38C56,53,37,63,17,69C-3,75,-24,77,-42,68C-60,59,-75,39,-79,17C-83,-5,-76,-29,-61,-42C-46,-55,-23,-57,-3,-54C17,-51,34,-69,48,-59Z" transform="translate(100 100)" />
+    </svg>
+    <svg class="spot-blob spot-blob--2" viewBox="0 0 200 200">
+      <path d="M39,-52C52,-43,65,-33,71,-19C77,-5,76,13,68,28C60,43,45,55,28,62C11,69,-8,71,-26,65C-44,59,-61,45,-69,27C-77,9,-76,-13,-66,-30C-56,-47,-37,-59,-19,-62C-1,-65,26,-61,39,-52Z" transform="translate(100 100)" />
+    </svg>
+    <svg class="spot-blob spot-blob--3" viewBox="0 0 200 200">
+      <path d="M44,-49C57,-37,68,-21,70,-4C72,13,65,31,52,44C39,57,20,65,1,64C-18,63,-37,53,-51,39C-65,25,-74,7,-71,-10C-68,-27,-53,-43,-37,-54C-21,-65,-4,-71,12,-68C28,-65,31,-61,44,-49Z" transform="translate(100 100)" />
+    </svg>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Sreelakshmy Prithviraj Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 36 36" fill="none">
+            <path d="M7 12C5 9 4 6 7 5C9 4.5 11 7 12 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M29 12C31 9 32 6 29 5C27 4.5 25 7 24 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <rect x="8" y="9" width="20" height="19" rx="9" fill="#FFFFFF" stroke="#231F20" stroke-width="2.2"/>
+            <path d="M9 14C13 11 16 14 14 19C12 22 9 20 8.5 17Z" fill="#231F20"/>
+            <circle cx="14.5" cy="17" r="1.4" fill="#231F20"/>
+            <circle cx="21.5" cy="17" r="1.4" fill="#231F20"/>
+            <rect x="10.5" y="20.5" width="15" height="8" rx="4" fill="#F4B4C0" stroke="#231F20" stroke-width="1.8"/>
+            <circle cx="15" cy="24.5" r="1" fill="#231F20"/>
+            <circle cx="21" cy="24.5" r="1" fill="#231F20"/>
+          </svg>
+        </span>
+        <span class="brand-text">Sreelakshmy<span>.moo</span></span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn moo-btn" id="mooBtn" type="button" title="Hear a cow moo!">
+          <span aria-hidden="true">🐄</span>
+          <span>Say Moo</span>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle Barn Dark Mode">
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+          <span id="themeLabel">Barn Mode</span>
+        </button>
+        <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="ear-tag">TAG #01 · KERALA, INDIA</span>
+            <span class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              Open to Data Analytics Roles
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="highlight">Sreelakshmy</span> Prithviraj.
+          </h1>
+
+          <p class="hero-summary">
+            Detail-oriented professional with a background in <strong>Renewable Energy</strong> and
+            <strong>Project Management</strong>, transitioning into <strong>Data Analytics</strong>.
+            Experienced in solar installations, KSEB documentation, regulatory approvals, and
+            stakeholder coordination — now upskilling in SQL, Python, Excel, and Power BI to turn
+            operational data into actionable dashboards.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#experience" class="btn btn-primary">Explore My Pasture Path</a>
+            <a href="#contact" class="btn btn-secondary">Send a Moo-ssage</a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <a class="hero-meta-item" href="mailto:sreelakshmyprithviraj@gmail.com">
+              <span>✉️</span> sreelakshmyprithviraj@gmail.com
+            </a>
+            <a class="hero-meta-item" href="https://github.com/sreelakshmyprithviraj-prog" target="_blank" rel="noopener noreferrer">
+              <span>💻</span> GitHub
+            </a>
+            <a class="hero-meta-item" href="https://www.linkedin.com/in/sreelakshmy-prithviraj08" target="_blank" rel="noopener noreferrer">
+              <span>🔗</span> LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Cow Mascot Stage -->
+        <aside class="mascot-stage" aria-label="Interactive cow mascot">
+          <div class="speech-bubble" id="mascotBubble">
+            <span id="mascotMessage">Mooo! Tap me or feed me a clover for a cheerful cow note!</span>
+          </div>
+          <div class="mascot-frame" id="mascotTrigger" role="button" tabindex="0" aria-label="Pet the cow mascot">
+            <img src="assets/cow-mascot.jpg" alt="Cute Holstein cow wearing round glasses sitting beside a solar panel and an analytics laptop" />
+          </div>
+          <div class="mascot-controls">
+            <span class="moo-counter" id="mooCounter">Clovers fed: 0 🍀</span>
+            <button type="button" class="clover-btn" id="feedCloverBtn">
+              <span>🍀</span> Feed Clover
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Ear-Tag Metrics Strip -->
+    <section class="metrics-strip" aria-label="Key Career Highlights">
+      <div class="container metrics-grid">
+        <article class="tag-card reveal">
+          <span class="tag-hole" aria-hidden="true"></span>
+          <div class="tag-number">EAR TAG #01</div>
+          <div class="tag-value">50+</div>
+          <div class="tag-label">PM Surya Ghar subsidy & solar approval workflows managed</div>
+        </article>
+        <article class="tag-card reveal">
+          <span class="tag-hole" aria-hidden="true"></span>
+          <div class="tag-number">EAR TAG #02</div>
+          <div class="tag-value">8.91</div>
+          <div class="tag-label">CCPA in BVoc Renewable Energy (2nd Position Holder)</div>
+        </article>
+        <article class="tag-card reveal">
+          <span class="tag-hole" aria-hidden="true"></span>
+          <div class="tag-number">EAR TAG #03</div>
+          <div class="tag-value">MCA</div>
+          <div class="tag-label">Pursuing Master of Computer Application at Amrita Viswa Vidyapeetham</div>
+        </article>
+        <article class="tag-card reveal">
+          <span class="tag-hole" aria-hidden="true"></span>
+          <div class="tag-number">EAR TAG #04</div>
+          <div class="tag-value">NCC 'C'</div>
+          <div class="tag-label">Air Wing Certificate — discipline, leadership & teamwork</div>
+        </article>
+      </div>
+    </section>
+
+    <div class="spot-divider" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- About & Transition Story -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">🐄 Grazing Through My Story</div>
+            <h2 class="section-title">From Solar Operations to Data Analytics</h2>
+            <p class="section-subtitle">
+              Blending hands-on renewable energy coordination with structured analytical thinking.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="card reveal">
+            <h3 style="font-family: var(--font-display); margin-top: 0;">Why Solar + Data + Cows?</h3>
+            <p style="color: var(--ink-muted); margin-top: 0;">
+              Over the past few years across Kerala’s solar ecosystem, I coordinated end-to-end
+              installations, KSEB regulatory approvals, client quotations, and PM Surya Ghar
+              subsidy pipelines. Seeing how tracking bottlenecks and documentation stages
+              directly impacts delivery speed sparked my transition into <strong>Data Analytics</strong>.
+            </p>
+            <div class="story-pillars">
+              <div class="pillar-row">
+                <div class="pillar-icon" aria-hidden="true">☀️</div>
+                <div>
+                  <h4>Renewable Energy Grounding</h4>
+                  <p>Site surveys, Helioscope & Google Earth shade analysis, and KSEB-compliant solar workflows.</p>
+                </div>
+              </div>
+              <div class="pillar-row">
+                <div class="pillar-icon" aria-hidden="true">📋</div>
+                <div>
+                  <h4>End-to-End Coordination</h4>
+                  <p>Managed stakeholder submissions, client quotations, and 50+ subsidy applications from registration to disbursement.</p>
+                </div>
+              </div>
+              <div class="pillar-row">
+                <div class="pillar-icon" aria-hidden="true">📊</div>
+                <div>
+                  <h4>Actionable Dashboards</h4>
+                  <p>Currently pursuing my MCA and upskilling in SQL, Python, Excel, and Power BI to turn raw operational logs into clear insights.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="card cow-corner-card reveal">
+            <div>
+              <div class="ear-tag" style="margin-bottom: 1rem;">MEADOW SPIRIT</div>
+              <svg class="cow-svg-illustration" viewBox="0 0 240 160" fill="none" aria-label="Friendly minimalist spotted cow illustration">
+                <ellipse cx="120" cy="144" rx="82" ry="10" fill="#DCEAD8"/>
+                <!-- Body -->
+                <rect x="64" y="64" width="112" height="68" rx="32" fill="#FFFFFF" stroke="#231F20" stroke-width="3"/>
+                <!-- Cow spots -->
+                <path d="M98 66C112 72 115 92 100 100C86 106 76 92 84 76C88 68 92 65 98 66Z" fill="#231F20"/>
+                <path d="M148 92C160 88 172 98 168 112C164 124 146 125 140 114C135 104 140 95 148 92Z" fill="#231F20"/>
+                <!-- Legs -->
+                <rect x="78" y="118" width="14" height="24" rx="6" fill="#FFFFFF" stroke="#231F20" stroke-width="3"/>
+                <rect x="148" y="118" width="14" height="24" rx="6" fill="#FFFFFF" stroke="#231F20" stroke-width="3"/>
+                <!-- Head -->
+                <rect x="40" y="42" width="54" height="50" rx="22" fill="#FFFFFF" stroke="#231F20" stroke-width="3"/>
+                <path d="M44 50C54 46 60 56 54 66C48 72 41 66 41 56Z" fill="#231F20"/>
+                <!-- Ears & Horns -->
+                <ellipse cx="36" cy="54" rx="10" ry="6" transform="rotate(-22 36 54)" fill="#FFFFFF" stroke="#231F20" stroke-width="2.5"/>
+                <path d="M52 42C49 34 52 29 56 32" stroke="#D6853F" stroke-width="4" stroke-linecap="round"/>
+                <path d="M80 42C83 34 80 29 76 32" stroke="#D6853F" stroke-width="4" stroke-linecap="round"/>
+                <!-- Eyes & Snout -->
+                <circle cx="57" cy="60" r="2.6" fill="#231F20"/>
+                <circle cx="77" cy="60" r="2.6" fill="#231F20"/>
+                <rect x="46" y="70" width="42" height="22" rx="11" fill="#F4B4C0" stroke="#231F20" stroke-width="2.5"/>
+                <circle cx="59" cy="79" r="2" fill="#231F20"/>
+                <circle cx="75" cy="79" r="2" fill="#231F20"/>
+                <path d="M62 85C65 88 69 88 72 85" stroke="#231F20" stroke-width="2" stroke-linecap="round"/>
+                <!-- Ear tag -->
+                <rect x="88" y="54" width="10" height="13" rx="3" fill="#D6853F" stroke="#231F20" stroke-width="2"/>
+                <!-- Tail -->
+                <path d="M176 88C190 88 194 102 188 112" stroke="#231F20" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="187" cy="115" r="5" fill="#231F20"/>
+              </svg>
+              <p class="cow-quote">
+                “Steady like a cow in a sunny Kerala meadow — calm under pressure, observant of every detail, and happiest when turning messy processes into clean, thriving systems.”
+              </p>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; border-top:1.5px dashed var(--border); padding-top:0.85rem;">
+              <span style="font-size:0.84rem; color:var(--ink-muted);">Click for a cow fun fact</span>
+              <button type="button" class="copy-pill" id="nextCowFactBtn">Next Fact 🐄</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="spot-divider" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Experience & Internships Pasture Path -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">🌿 Career Pasture Path</div>
+            <h2 class="section-title">Work Experience & Training</h2>
+            <p class="section-subtitle">
+              Hands-on solar project management, KSEB compliance, and field feasibility surveys.
+            </p>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter experience">
+            <button class="filter-tab active" data-filter="all" type="button">All (4)</button>
+            <button class="filter-tab" data-filter="work" type="button">Work Experience (2)</button>
+            <button class="filter-tab" data-filter="internship" type="button">Internships & OJT (2)</button>
+          </div>
+        </div>
+
+        <div class="timeline" id="timelineList">
+          <article class="timeline-item reveal" data-category="work">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="role-title">Junior Project Manager</h3>
+                  <div class="org-name">Dyuthi Industries Limited</div>
+                </div>
+                <div class="timeline-meta">
+                  <span class="type-badge">Work Experience</span>
+                  <span class="meta-chip">07/2025 – 02/2026</span>
+                  <span class="meta-chip">📍 Tripunithura</span>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Managed end-to-end solar installation workflows, KSEB documentation, government subsidy
+                applications, telemarketing initiatives, and client quotations.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-category="work">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="role-title">Project Coordinator</h3>
+                  <div class="org-name">Sunrayz Solar Solutions</div>
+                </div>
+                <div class="timeline-meta">
+                  <span class="type-badge">Work Experience</span>
+                  <span class="meta-chip">11/2024 – 06/2025</span>
+                  <span class="meta-chip">📍 Muvattupuzha</span>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Coordinated KSEB-compliant subsidy and loan documentation, streamlined stakeholder-based
+                submissions, and managed 50+ PM Surya Ghar subsidy applications from registration to disbursement.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-category="internship">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="role-title">Junior Project Coordinator</h3>
+                  <div class="org-name">Siret Energy Engineering Pvt Ltd</div>
+                </div>
+                <div class="timeline-meta">
+                  <span class="type-badge">Internship</span>
+                  <span class="meta-chip">05/2024 – 08/2024</span>
+                  <span class="meta-chip">📍 Kochi</span>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Streamlined documentation and approval processes for 50+ solar installations.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-category="internship">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="role-title">On Job Training</h3>
+                  <div class="org-name">KIAH Energies Pvt Ltd</div>
+                </div>
+                <div class="timeline-meta">
+                  <span class="type-badge">Training</span>
+                  <span class="meta-chip">12/2022 – 01/2023</span>
+                  <span class="meta-chip">📍 Kochi</span>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Conducted site surveys and shade analysis using Helioscope and Google Earth to evaluate
+                solar installation feasibility.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="spot-divider" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Skills & Interactive Analytics Demo -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">🥛 Dairy-Fresh Skillset</div>
+            <h2 class="section-title">Skills & Analytics Toolkit</h2>
+            <p class="section-subtitle">
+              Pairing operational project discipline with modern data analysis and dashboarding tools.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skill-crates">
+            <article class="crate-card reveal">
+              <div class="crate-header">
+                <h3 class="crate-title"><span>🧮</span> Data Analysis</h3>
+                <span class="ear-tag">CORE FOCUS</span>
+              </div>
+              <div class="chip-group">
+                <span class="skill-chip">Excel</span>
+                <span class="skill-chip">SQL</span>
+                <span class="skill-chip">Python</span>
+              </div>
+            </article>
+
+            <article class="crate-card reveal">
+              <div class="crate-header">
+                <h3 class="crate-title"><span>📈</span> Data Visualization</h3>
+                <span class="ear-tag">DASHBOARDS</span>
+              </div>
+              <div class="chip-group">
+                <span class="skill-chip">Power BI</span>
+                <span class="skill-chip">Excel Dashboards</span>
+              </div>
+            </article>
+
+            <article class="crate-card reveal">
+              <div class="crate-header">
+                <h3 class="crate-title"><span>🤝</span> Project Management & Solar Tools</h3>
+                <span class="ear-tag">OPERATIONS</span>
+              </div>
+              <div class="chip-group">
+                <span class="skill-chip">Stakeholder Management</span>
+                <span class="skill-chip">End-to-End Coordination</span>
+                <span class="skill-chip">Process Optimization</span>
+                <span class="skill-chip">KSEB Documentation</span>
+                <span class="skill-chip">Helioscope</span>
+                <span class="skill-chip">Google Earth</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Interactive Sample Analytics Preview -->
+          <aside class="analytics-widget reveal" aria-label="Interactive Solar Workflow Analytics Demo">
+            <div class="widget-topbar">
+              <div class="widget-title-group">
+                <h3>Solar Workflow Analytics Preview</h3>
+                <p>Interactive sample showing how I structure operational pipelines (50+ projects scope)</p>
+              </div>
+              <div class="view-pills" role="group" aria-label="Dashboard lens">
+                <button type="button" class="view-pill active" data-lens="pipeline">Pipeline</button>
+                <button type="button" class="view-pill" data-lens="sql">SQL Lens</button>
+              </div>
+            </div>
+
+            <div id="pipelineView">
+              <div class="funnel-bars">
+                <div class="funnel-row">
+                  <div class="funnel-label-row">
+                    <span>1. Site Survey & Feasibility (Helioscope / Quotes)</span>
+                    <span>100%</span>
+                  </div>
+                  <div class="funnel-track"><div class="funnel-fill" style="width: 100%"></div></div>
+                </div>
+                <div class="funnel-row">
+                  <div class="funnel-label-row">
+                    <span>2. PM Surya Ghar Registration & KSEB Filing</span>
+                    <span>92%</span>
+                  </div>
+                  <div class="funnel-track"><div class="funnel-fill" style="width: 92%"></div></div>
+                </div>
+                <div class="funnel-row">
+                  <div class="funnel-label-row">
+                    <span>3. Regulatory Inspection & Installation</span>
+                    <span>84%</span>
+                  </div>
+                  <div class="funnel-track"><div class="funnel-fill" style="width: 84%"></div></div>
+                </div>
+                <div class="funnel-row">
+                  <div class="funnel-label-row">
+                    <span>4. Subsidy & Loan Disbursement Complete</span>
+                    <span>78%</span>
+                  </div>
+                  <div class="funnel-track"><div class="funnel-fill" style="width: 78%"></div></div>
+                </div>
+              </div>
+              <p style="font-size: 0.82rem; color: var(--ink-muted); margin: 0;">
+                * Illustrative stage funnel modeled on solar installation & subsidy coordination workflows to demonstrate Power BI / Excel KPI framing.
+              </p>
+            </div>
+
+            <div id="sqlView" hidden>
+              <pre class="sql-preview"><code><span class="sql-cm">-- Track PM Surya Ghar subsidy stage turnaround</span>
+<span class="sql-kw">SELECT</span>
+  stage_name,
+  <span class="sql-fn">COUNT</span>(application_id) <span class="sql-kw">AS</span> total_applications,
+  <span class="sql-fn">ROUND</span>(<span class="sql-fn">AVG</span>(days_in_stage), 1) <span class="sql-kw">AS</span> avg_days
+<span class="sql-kw">FROM</span> solar_subsidy_pipeline
+<span class="sql-kw">WHERE</span> compliance_status = <span class="sql-fn">'KSEB_APPROVED'</span>
+<span class="sql-kw">GROUP BY</span> stage_name
+<span class="sql-kw">ORDER BY</span> avg_days <span class="sql-kw">DESC</span>;</code></pre>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="spot-divider" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Education, Academic Project & Achievements -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">🎓 Barn of Knowledge</div>
+            <h2 class="section-title">Education, Project & Achievements</h2>
+            <p class="section-subtitle">
+              Academic foundation in renewable energy and computer applications, backed by recognized honors.
+            </p>
+          </div>
+        </div>
+
+        <div class="edu-achieve-grid">
+          <div class="edu-list">
+            <article class="edu-item reveal">
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.4rem;">
+                <span class="type-badge">Postgraduate</span>
+                <span class="meta-chip">07/2026 – Present</span>
+              </div>
+              <h3>Master of Computer Application (MCA)</h3>
+              <div class="edu-school">Amrita Viswa Vidyapeetham</div>
+              <p style="margin:0; font-size:0.9rem; color:var(--ink-muted);">
+                Strengthening software, database, and analytical computing skills for data-driven roles.
+              </p>
+            </article>
+
+            <article class="edu-item reveal">
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.4rem;">
+                <span class="type-badge">Undergraduate</span>
+                <span class="meta-chip">2021 – 2024 · Ernakulam</span>
+              </div>
+              <h3>BVoc Renewable Energy</h3>
+              <div class="edu-school">St. Albert’s College [Autonomous]</div>
+              <div class="ear-tag">CCPA: 8.91</div>
+            </article>
+          </div>
+
+          <div class="edu-list">
+            <article class="achievement-card reveal">
+              <div class="ribbon-badge" aria-hidden="true">🥈</div>
+              <div>
+                <h3 style="font-family:var(--font-display); margin:0 0 0.25rem;">2nd Position Holder</h3>
+                <p style="margin:0; font-size:0.92rem; color:var(--ink-muted);">
+                  BVoc Renewable Energy, St. Albert’s College [Autonomous] — academic excellence across renewable energy coursework and applied training.
+                </p>
+              </div>
+            </article>
+
+            <article class="achievement-card reveal">
+              <div class="ribbon-badge" aria-hidden="true">✈️</div>
+              <div>
+                <h3 style="font-family:var(--font-display); margin:0 0 0.25rem;">NCC ‘C’ Certificate — Air Wing</h3>
+                <p style="margin:0; font-size:0.92rem; color:var(--ink-muted);">
+                  Earned the highest National Cadet Corps certification in the Air Wing, building leadership, teamwork, and operational discipline.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Academic Project Spotlight -->
+        <article class="project-spotlight reveal">
+          <div style="max-width: 660px;">
+            <span class="project-badge">⚡ FINAL-YEAR ACADEMIC PROJECT · 01/2024</span>
+            <h3 style="font-family:var(--font-display); font-size:1.45rem; margin:0 0 0.35rem;">
+              Solar Power Bank — Volta Electrics Pvt Ltd
+            </h3>
+            <p style="margin:0; color:var(--ink-muted);">
+              Developed a solar power bank as a final-year academic project in collaboration with
+              <strong>Volta Electrics Pvt Ltd</strong>, applying photovoltaic energy principles to portable clean-power storage.
+            </p>
+          </div>
+          <span class="ear-tag">CLEAN ENERGY HARDWARE</span>
+        </article>
+      </div>
+    </section>
+
+    <div class="spot-divider" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">💌 Say Hello</div>
+            <h2 class="section-title">Send a Moo-ssage</h2>
+            <p class="section-subtitle">
+              Looking for an enthusiastic Data Analytics or Solar Operations professional? Let’s connect!
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card card-butter reveal">
+            <h3 style="font-family:var(--font-display); margin-top:0;">Direct Pasture Lines</h3>
+            <p style="color:var(--ink-muted); font-size:0.94rem;">
+              Based in <strong>Kerala, India</strong>. Available for data analytics internships, entry-level analyst roles, and renewable energy operations collaborations.
+            </p>
+
+            <div class="contact-links">
+              <div class="contact-link-card">
+                <a class="contact-link-left" href="mailto:sreelakshmyprithviraj@gmail.com">
+                  <span>✉️</span>
+                  <span>sreelakshmyprithviraj@gmail.com</span>
+                </a>
+                <button type="button" class="copy-pill" data-copy="sreelakshmyprithviraj@gmail.com">Copy</button>
+              </div>
+
+              <div class="contact-link-card">
+                <a class="contact-link-left" href="tel:+919778581854">
+                  <span>📞</span>
+                  <span>+91 9778581854</span>
+                </a>
+                <button type="button" class="copy-pill" data-copy="+91 9778581854">Copy</button>
+              </div>
+
+              <a class="contact-link-card" href="https://github.com/sreelakshmyprithviraj-prog" target="_blank" rel="noopener noreferrer">
+                <span class="contact-link-left">
+                  <span>💻</span>
+                  <span>github.com/sreelakshmyprithviraj-prog</span>
+                </span>
+                <span class="copy-pill">Open ↗</span>
+              </a>
+
+              <a class="contact-link-card" href="https://www.linkedin.com/in/sreelakshmy-prithviraj08" target="_blank" rel="noopener noreferrer">
+                <span class="contact-link-left">
+                  <span>🔗</span>
+                  <span>linkedin.com/in/sreelakshmy-prithviraj08</span>
+                </span>
+                <span class="copy-pill">Open ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="card reveal" id="contactForm">
+            <h3 style="font-family:var(--font-display); margin-top:0;">Quick Note Composer</h3>
+            <div class="form-grid">
+              <div class="field">
+                <label for="senderName">Your Name</label>
+                <input id="senderName" name="name" type="text" placeholder="e.g., Hiring Manager / Recruiter" required />
+              </div>
+              <div class="field">
+                <label for="senderSubject">Topic</label>
+                <input id="senderSubject" name="subject" type="text" placeholder="e.g., Data Analyst Opportunity" required />
+              </div>
+              <div class="field">
+                <label for="senderMessage">Message</label>
+                <textarea id="senderMessage" name="message" rows="4" placeholder="Write a friendly hello..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-sage">
+                <span>🐄</span> Compose Email in Mail App
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="meadow-footer">
+    <div class="container footer-inner">
+      <div class="footer-cow-row">
+        <span>🐄</span>
+        <span>Sreelakshmy Prithviraj</span>
+        <span>🌾</span>
+      </div>
+      <p class="footer-note">
+        Crafted with warm cream, sunny solar energy, and cow-approved charm · Kerala, India
+      </p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
